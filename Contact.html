@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<style>
+ *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: poppins, sans-serif;
+    text-decoration: none;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+.hero-header{
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    background: #222;
+}
+.wrapper{
+    width: 1200px;
+    max-width: 95%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+header{
+    padding: 40px 0 30px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.logo{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo i{
+    height: 45px;
+    width: 45px;
+    background-color: #eb6b09ff;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    padding: 10px;
+    margin-right: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+.logo .logo-text{
+    font-size: 24px;
+    font-weight: 500;
+    color: #fff;
+}
+
+nav .navlinks{
+    list-style-type: none;
+}
+nav .navlinks li{
+    display: inline-block;
+}
+nav .navlinks li a{
+    color: #e5e5e5;
+    margin-right: 2.5rem;
+}
+nav .navlinks li a:hover{
+    color: #f27725ff;
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    background: linear-gradient(80deg, #e76119ff, #e42828ff);
+    width: 100%;
+    min-height:  80vh;
+    padding: 5rem 2rem;
+    box-sizing: border-box;
+    background-position: center;
+    background-size: cover;
+}   
+
+.container .hero-pic{
+    width: 280px;
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 10px solid #c9c9c9ff;
+    box-shadow: 5px 7px 25px rgba(0,0,0,0.5);
+}
+
+.hero-pic img{
+    height: 100%;
+    width: 100%;
+    transition: 0,5s;
+}
+
+.hero-pic img a:hover{
+    transform: scale(1.2);
+}
+
+.hero-text{
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    margin-top: 0;
+    padding-top: 50px;
+
+}
+
+.hero-text h5{
+    color: #e5e5e5;
+    font-size: 14px;
+}
+
+.hero-text h1{
+    color: #ffee00ff;
+    font-size: 3rem;
+    padding-bottom: 50px;
+}
+
+.hero-text p{
+    color: #e5e5e5;
+}
+
+.btn.active{
+    border-color: #ffee00ff;
+}
+
+.hero-text .social i{
+    color: #e5e5e5;
+    font-size: 18px;
+    margin-right: 10px;
+    transition: 0.5s;
+}
+
+.hero-text .social h3 a{
+    text-decoration: none;
+    display: center;
+    color: #ffffff;
+}
+
+.hero-text .social i a:hover{
+    color: #ffee00ff;
+}
+
+.hero-text .social i:hover{
+    color: #ffee00ff;
+    transform: rotate(360deg);
+}
+
+
+
+@media(max-width:960px)
+{ 
+         nav .togglebtn{
+        display: flex;
+    }
+
+    .click{
+        top: 45px;
+    }
+
+    .click span{
+        position: absolute;
+        margin-top: 12px;
+    }
+
+    .click span:first-child{
+        transform: rotate(-45deg);
+    }
+
+    .click span:nth-child(2)
+    {
+        opacity: 0;
+        margin: 0;
+    }
+
+    click span:last-child{
+        transform: rotate(45deg);
+        top:0;
+    }
+
+    nav.navlinks{
+        position: absolute;
+        top: 60px;
+        right: -100%;
+        flex-direction: column;
+        width: 60%;
+        height: 100vh;
+        background-color: #222;
+        z-index: 3;
+        box-shadow: 5px 13px 30px rgba(0,0,0,0.1);
+        transition: 0.5s;
+        padding: 25px 0px;
+    }
+    nav .navlinks li{
+        display: flex;
+    }
+
+    nav .navlinks li a{
+        display: block;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    nav .navlinks.open{
+        right: 0;
+    }
+
+    .container .btn-group .btn1, .btn2{
+        margin: 10px;
+        display: block;
+    }
+
+    .hero-text p{
+        letter-spacing: 1;
+    }
+
+}
+
+
+@media(max-width:7680x)
+{
+    .container{
+        flex-direction: column;
+        padding-top: 2rem;
+    }
+    .hero-text{
+        padding: 40px 0px;
+    }
+}  
+</style>
+<body>
+    <div class="hero-header">
+
+        <div class="wrapper">
+            <header>
+                <div class="logo">
+                    <i class="fa-solid fa-a"></i>
+                    <div class="logo-text">Ailyn Shaffa Khalissa</div>
+                </div>
+                <nav>
+
+                    <ul class="navlinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="portofolio.html">My Project</a></li>
+                    <li><a href="Contact.html">Contact Me</a></li>
+                    </ul>
+                </nav>
+
+            </header>
+
+            <div class="container">
+                <div class="hero-pic">
+                    <img src="img/personal-photo.jpg" alt="Profile Pic Ailyn Shaffa Khalissa">
+                </div>
+                <div class="hero-text">
+                    <h1>Contact</h1>
+
+                    <div class="social">
+                        <h3><a href="mailto:ailynshaffak@gmail.com" aria-label="email"><i class="fa-solid fa-envelope" target="_blank"></i>Email</a></h3>
+                        <h3><a href="https://wa.me/6283877222188?text=Halo%20Ailyn%2C%20saya%20tertarik%20dengan%20portofolio%20Anda" aria-label="whatsapp"><i class="fa-brands fa-whatsapp" target="_blank"></i>Whatsapp</a></h3>                
+                        <h3><a href="https://www.linkedin.com/in/ailynshaffakhalissa"><i class="fa-brands fa-linkedin-in" target="_blank"></i>Linkedln</a></div></h3>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>-->  <!--text efek pakai link Typed.js-->
+    <script>
+        var nav=document.querySelector(".navlinks");
+        var links=document.querySelector(".navlinks li");
+
+        var typed=new Typed(".input",{
+            strings:["Frontend Developer","Web Developer"],
+            typedSpeed:70,
+            backSpeed:55,
+            loop:true
+        });
+    </script>
+</body>
+</html>
